@@ -1,0 +1,91 @@
+# --------------------------
+# Visual Studio / IDE
+# --------------------------
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/
+
+# --------------------------
+# Build output
+# --------------------------
+bin/
+obj/
+out/
+TestResults/
+**/bin/
+**/obj/
+
+# --------------------------
+# NuGet
+# --------------------------
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+nupkg/
+# optionally ignore local NuGet caches
+# ~/.nuget/packages/
+
+# --------------------------
+# Logs
+# --------------------------
+*.log
+*.vspscc
+*.pdb
+*.cache
+
+# --------------------------
+# Rider / JetBrains
+# --------------------------
+.idea/
+*.iml
+
+# --------------------------
+# Publish / Deployment / Temporary
+# --------------------------
+*.publishsettings
+*.pubxml
+*.userprefs
+*.pidb
+*.seed
+*.mdb
+*.dbmdl
+*.bak
+*.backup
+*.tmp
+*.temp
+*.swp
+
+# --------------------------
+# Test output
+# --------------------------
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# --------------------------
+# OS-specific
+# --------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Linux
+*~
+
+# --------------------------
+# Other sensitive / secret files
+# --------------------------
+# Optional: don't check in credentials, config files with passwords, etc.
+appsettings.Local.json
+*.pfx
+*.key
